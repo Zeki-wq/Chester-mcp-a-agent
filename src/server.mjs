@@ -5,7 +5,7 @@ import { registerChesterTools } from './tools.mjs'
 export async function startChesterMcpServer() {
   const server = new McpServer({
     name: 'chester-mcp-agent',
-    version: '1.0.0',
+    version: '1.0.1',
   })
 
   registerChesterTools(server)

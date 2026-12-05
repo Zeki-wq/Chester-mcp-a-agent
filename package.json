@@ -1,10 +1,11 @@
 {
   "name": "chester-mcp-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP (Model Context Protocol) server for Chester Video Editor — connects Claude, Codex, Antigravity, OpenCode, and any MCP client.",
   "type": "module",
   "main": "./src/server.mjs",
   "bin": {
+    "chester-mcp-agent": "./bin/chester-mcp.mjs",
     "chester-mcp": "./bin/chester-mcp.mjs",
     "chester-mcp-setup": "./bin/setup.mjs"
   },
