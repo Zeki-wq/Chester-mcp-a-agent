@@ -1,0 +1,43 @@
+{
+  "name": "chester-mcp-agent",
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) server for Chester Video Editor — connects Claude, Codex, Antigravity, OpenCode, and any MCP client.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "chester-mcp": "./bin/chester-mcp.mjs",
+    "chester-mcp-setup": "./bin/setup.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/chester-mcp.mjs",
+    "setup": "node ./bin/setup.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "chester",
+    "video-editor",
+    "claude",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zeki-wq/Chester-mcp-a-agent.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
